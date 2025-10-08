@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>/GRAPHIC.VISION/</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo">/GRAPHIC.VISION/</h1>
+        <nav class="navbar">
+            <a href="#hero">Inicio</a>
+            <a href="#about">Sobre Mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h2>Diseño para el Futuro</h2>
+                <p>Creamos identidades visuales que desafían el presente con tecnología y arte. Innovación en cada píxel.</p>
+                <button id="cta-button" class="cta-button">Ver Proyectos</button>
+            </div>
+            <script>
+                document.getElementById('cta-button').addEventListener('click', function() {
+                    const images = [
+                        'imagenes/Gemini_Generated_Image_7wj1gj7wj1gj7wj1.png',
+                        'imagenes/mindbloom.png',
+                        'imagenes/Gemini_Generated_Image_uklu7huklu7huklu.png'
+                    ];
+                    let html = '<html><head><title>Mosaico de Proyectos</title><style>body{font-family:sans-serif;background:#111;color:#fff;margin:0;padding:2em;} .mosaic{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;} .mosaic img{width:100%;height:auto;border-radius:10px;box-shadow:0 2px 8px #000a;}</style></head><body><h2>Mosaico de Proyectos</h2><div class="mosaic">';
+                    images.forEach(src => {
+                        html += `<img src="${src}" alt="Proyecto">`;
+                    });
+                    html += '</div></body></html>';
+                    const win = window.open('', '_blank');
+                    win.document.write(html);
+                    win.document.close();
+                });
+            </script>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h3>Sobre Mí Rogger Morinigo</h3>
+            <div class="about-content">
+                <p>Soy un diseñador gráfico con un enfoque en la estética cyberpunk y high-tech. Mi misión es transformar ideas complejas en experiencias visuales limpias, impactantes y con visión de futuro.</p>
+                <p>Especializado en Branding Modular, UI/UX conceptual e Ilustración Digital de Alto Contraste.</p>
+            </div>
+        </section>
+
+        <section id="proyectos" class="section projects-section">
+            <h3>Proyectos Recientes</h3>
+            <div class="project-list">
+                <div class="project-item" data-project="01">
+                    <img src="imagenes/Gemini_Generated_Image_7wj1gj7wj1gj7wj1.png" alt="Imagen del proyecto Cyber" class="project-thumbnail">
+                    <h4>Identidad de Marca CYBER</h4>
+                </div>
+                <div class="project-item" data-project="02">
+                    <img src="imagenes/mindbloom.png" alt="Imagen del proyecto UI/UX App" class="project-thumbnail">
+                    <h4>Diseño UI/UX de App</h4>
+                </div>
+                <div class="project-item" data-project="03">
+                    <img src="imagenes/Gemini_Generated_Image_uklu7huklu7huklu.png" alt="Imagen del proyecto Ilustración Neón" class="project-thumbnail">
+                    <h4>Ilustración NEÓN</h4>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section contact-section">
+            <h3>Conecta / Portal de Contacto</h3>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre / Alias</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail / ID</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje / Requerimiento</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Enviar Transmisión</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Graphic Vision. Tecnología Visual Avanzada.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
